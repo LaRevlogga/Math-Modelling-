@@ -1,0 +1,161 @@
+body {
+    background:
+        radial-gradient(circle at top, #1a1f2b, #05070d 70%);
+    color: #e8dcc7;
+    font-family: Inter, sans-serif;
+    margin: 0;
+}
+
+/* MAIN */
+.container {
+    width: 92%;
+    margin: auto;
+    padding-top: 40px;
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 40px;
+
+    background: linear-gradient(
+        90deg,
+        #c5a880,
+        #f4ead7
+    );
+
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* CONTROLS */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 24px;
+
+    background: rgba(255,255,255,0.05);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    border-radius: 20px;
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 8px 40px rgba(0,0,0,0.35);
+}
+
+/* INPUTS */
+select,
+input {
+    background: #232734;
+    color: #e8dcc7;
+
+    border: none;
+
+    padding: 10px 14px;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+select:hover,
+input:hover {
+    background: #2d3242;
+}
+
+/* BUTTON */
+button {
+    background:
+        linear-gradient(
+            135deg,
+            #c5a880,
+            #8f6d3c
+        );
+
+    color: black;
+
+    font-weight: 600;
+
+    border: none;
+
+    padding: 12px 18px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+button:hover {
+    transform: translateY(-2px) scale(1.03);
+
+    box-shadow:
+        0 6px 24px rgba(197,168,128,0.25);
+}
+
+/* PLOTS */
+.plots {
+    margin-top: 40px;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+}
+
+.plots img {
+
+    width: 30%;
+    min-width: 320px;
+
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.03);
+
+    padding: 10px;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 10px 40px rgba(0,0,0,0.35);
+}
+
+.plots img:hover {
+    transform:
+        translateY(-5px)
+        scale(1.02);
+}
+
+/* ANIMATION CANVAS */
+canvas {
+    margin-top: 35px;
+
+    width: 100%;
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255,255,255,0.02),
+            rgba(255,255,255,0.01)
+        );
+
+    border:
+        1px solid rgba(255,255,255,0.05);
+}
+
+/* AUDIO */
+audio {
+    margin-top: 30px;
+    width: 100%;
+}

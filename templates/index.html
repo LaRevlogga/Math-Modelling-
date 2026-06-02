@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html translate="no">
+<head>
+    <meta name="google" content="notranslate">
+    <title>Raga Meend Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🎶 Raga Meend Generator</h1>
+
+<select id="raga"></select>
+<div id="raga-display"></div>
+
+<select id="start"></select>
+<select id="end"></select>
+
+<input type="range" id="T" min="0.2" max="2" step="0.1" value="1">
+<input type="range" id="gamma" min="0" max="100" step="5" value="50">
+
+<button onclick="compute()">Generate</button>
+
+<div class="plots">
+    <img id="traj">
+    <img id="phase">
+    <img id="spec">
+</div>
+
+<canvas id="animCanvas"></canvas>
+
+<audio id="audio" controls></audio>
+
+</div>
+
+<script>
+const SWARAS = JSON.parse('{{ swaras | tojson | safe }}');
+const RAGAS = JSON.parse('{{ ragas | tojson | safe }}');
+</script>
+<script src="/static/script.js"></script>
+
+</body>
+</html>
